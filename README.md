@@ -1,5 +1,7 @@
 # NYC Eats
 
+Not sure where to go for dinner?
+
 NYC Eats helps you pick a restaurant from New York City’s five boroughs. Spin the Meal Machine, filter by borough and cuisine, and browse recent picks. Restaurant listings come from NYC Open Data.
 
 ## Local preview
